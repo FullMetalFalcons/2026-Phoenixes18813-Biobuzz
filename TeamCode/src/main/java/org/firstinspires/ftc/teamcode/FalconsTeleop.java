@@ -54,7 +54,7 @@ public class FalconsTeleop extends OpMode {
 
     // ================= TUNING VALUES (change these on the real robot) =================
     // Intake power (-1 to 1)
-    static final double INTAKE_IN_POWER  = 0.75;
+    static final double INTAKE_IN_POWER  = 0.83;
     static final double INTAKE_OUT_POWER = -1.0;
 
     // This season's shooter motor is a goBILDA 6000 RPM motor: 28 ticks per rev, max about 2800 ticks/sec.
